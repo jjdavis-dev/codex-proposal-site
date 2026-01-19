@@ -1,0 +1,46 @@
+.hero {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(13, 110, 253, 0.18),
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(25, 135, 84, 0.16),
+      transparent 55%
+    );
+}
+
+.card img.service-img {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Smaller size for a specific service image */
+.smaller-image {
+  height: 120px !important;
+}
+
+.badge.text-bg-secondary {
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.badge.text-bg-secondary:hover {
+  opacity: 0.85;
+}
+
+/* Navbar logo */
+.navbar-brand img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Footer logo */
+.footer-logo {
+  opacity: 0.9;
+  height: 32px;
+  width: auto;
+}

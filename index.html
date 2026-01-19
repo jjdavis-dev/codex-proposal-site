@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Codex Academy (Website Proposal)</title>
+    <!-- Favicon -->
+    <link rel="icon" href="./assets/favicon.ico" type="image/x-icon" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+
+  <body>
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+      <div class="container">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="./index.html"
+        >
+          <img src="./assets/logo.png" alt="Codex Academy Logo" height="36" />
+          <span class="fw-semibold">Learn to code. Save the world.</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero py-5">
+      <div class="container py-4">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <h1 class="display-5 fw-bold mb-3">
+              Proposal: A New Website Experience for Codex Academy
+            </h1>
+
+            <p class="lead text-muted mb-4">
+              This demo presents a modern, student-focused redesign concept for
+              Codex Academy’s website. The goal is to improve enrollment
+              conversions, clearly communicate programs, and make it easy for
+              prospective students, employers, and partners to connect with the
+              academy.
+            </p>
+
+            <div class="d-flex gap-2 flex-wrap">
+              <a class="btn btn-primary btn-lg" href="./services.html"
+                >View Services</a
+              >
+              <a class="btn btn-outline-secondary btn-lg" href="./contact.html"
+                >Contact Codex Team</a
+              >
+            </div>
+
+            <div class="mt-4 small text-muted">
+              ✅ Responsive • ✅ Supabase Fetch • ✅ Lead Form • ✅ Image Bucket
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h2 class="h5 fw-semibold">Proposal Goals</h2>
+                <p class="text-muted mb-3">
+                  The current Codex Academy site can be improved by organizing
+                  information around user needs: prospective students exploring
+                  courses, applicants seeking admissions help, and employers
+                  looking for trained developers.
+                </p>
+
+                <ul class="list-unstyled mb-0">
+                  <li class="d-flex gap-2 mb-2">
+                    <span class="badge text-bg-success">1</span>
+                    <span>Clear presentation of programs and services</span>
+                  </li>
+                  <li class="d-flex gap-2 mb-2">
+                    <span class="badge text-bg-success">2</span>
+                    <span
+                      >Simple contact workflow for enrollment questions</span
+                    >
+                  </li>
+                  <li class="d-flex gap-2">
+                    <span class="badge text-bg-success">3</span>
+                    <span
+                      >Content managed through Supabase for easy updates</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- FEATURE STRIP -->
+    <section class="py-5 bg-light border-top border-bottom">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 fw-semibold">Professional layout</h3>
+                <p class="text-muted mb-0">
+                  Bootstrap navbar, grid, and cards for a clean look across
+                  devices.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 fw-semibold">Supabase-powered</h3>
+                <p class="text-muted mb-0">
+                  Services are fetched from a table and rendered safely with DOM
+                  APIs.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h3 class="h5 fw-semibold">Lead capture</h3>
+                <p class="text-muted mb-0">
+                  Contact form inserts a lead row and confirms success with a
+                  friendly message.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 border-top">
+      <div class="container text-center small text-muted">
+        <div class="mb-2">
+          <img src="./assets/logo.png" alt="Codex Academy Logo" height="32" />
+        </div>
+
+        © <span id="year"></span> Codex Academy • Website Proposal Prototype
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = String(
+        new Date().getFullYear(),
+      );
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
