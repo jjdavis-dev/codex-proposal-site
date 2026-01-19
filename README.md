@@ -8,8 +8,8 @@ capture inquiries from prospective students and employers, and allow staff to ma
 content through Supabase without technical knowledge.
 
 ## Links
-- Live Site: (paste Netlify URL here)
-- Repo: (paste GitHub URL here)
+- Live Site: https://codex-proposal-site.netlify.app/
+- Repo: https://github.com/jjdavis-dev/codex-proposal-site.git
 
 ## Features (Checklist)
 - Responsive layout with Bootstrap (mobile-first)
